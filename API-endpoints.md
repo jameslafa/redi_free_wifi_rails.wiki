@@ -1,6 +1,6 @@
 # Redi free wifi API
 
-Out API is a [Restful API](https://en.wikipedia.org/wiki/Representational_state_transfer).
+This is a [Restful API](https://en.wikipedia.org/wiki/Representational_state_transfer).
 
 ## Configuration
 
